@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tarefas Simples</title>
+</head>
+<body>
+  <h1>Lista de Tarefas</h1>
+  
+  <input type="text" id="tarefa" placeholder="Digite uma tarefa">
+  <button onclick="adicionar()">Adicionar</button>
+  
+  <ul id="lista"></ul>
+  
+  <script>
+    function adicionar(){
+      const input = document.getElementById('tarefa');
+      const texto = input.value.trim();
+      if (texto) {
+        const li = document.createElement('li');
+        li.textContent = texto;
+        document.getElementById('lista').appendChild(li);
+        input.value = '';
+      }
+    }
+  </script>
+</body>
+</html>
